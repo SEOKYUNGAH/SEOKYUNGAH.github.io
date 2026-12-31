@@ -1693,3 +1693,26 @@ rt {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* ---------- Language switch (JA ⇄ EN) ---------- */
+.lang-link {
+  display: inline-flex;
+  align-items: center;
+  padding: .42rem .82rem;
+  border: 1px solid rgba(20, 33, 61, .16);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, .85);
+  color: var(--navy);
+  font-family: var(--latin);
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color .18s ease, background .18s ease;
+}
+.lang-link:hover { border-color: var(--gold); background: #EADFC8; }
+@media (max-width: 600px) {
+  .site-header .lang-link { display: none; }
+}
