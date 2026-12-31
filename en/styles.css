@@ -110,6 +110,8 @@ a { color: inherit; }
   background: transparent;
   color: #fff;
   font-weight: 500;
+  padding: .92rem 1.5rem;
+  font-size: .94rem;
 }
 .btn-ghost:hover { background: rgba(255, 255, 255, .09); }
 
@@ -322,7 +324,7 @@ a { color: inherit; }
 .cover-badge {
   position: absolute;
   left: 50%;
-  bottom: -18px;
+  bottom: -38px;
   transform: translateX(-50%);
   display: inline-flex;
   align-items: center;
@@ -412,6 +414,8 @@ a { color: inherit; }
   justify-content: center;
   gap: 10px;
   margin: 28px 0 24px;
+  padding: 0;
+  list-style: none;
 }
 .chip {
   padding: 6px 16px;
@@ -509,7 +513,7 @@ a { color: inherit; }
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr);
   gap: 18px;
-  align-items: stretch;
+  align-items: start;
 }
 .calc-card {
   background: var(--card);
@@ -955,7 +959,7 @@ a { color: inherit; }
   .brand-name { font-size: .9rem; }
   .brand-en { font-size: .6rem; }
   .header-cta { padding: .46rem .8rem; font-size: .72rem; }
-  .hero-visual { width: min(74vw, 300px); margin-bottom: 14px; }
+  .hero-visual { width: min(74vw, 300px); margin-bottom: 44px; }
   .halves { grid-template-columns: 1fr; }
   .term-track { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
   .term-name { font-size: .72rem; }

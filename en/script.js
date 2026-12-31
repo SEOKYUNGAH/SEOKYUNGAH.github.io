@@ -455,7 +455,7 @@
 
   function highlightCard(stem, index) {
     clearHighlight();
-    var card = document.getElementById(stem.id);
+    var card = document.getElementById(stem.name.toLowerCase());
     if (!card) return;
     card.classList.add('is-mine');
     var badge = card.querySelector('.dm-you');
@@ -533,7 +533,7 @@
 
     var actions = el('div', 'result-actions');
     var cardLink = el('a', 'btn btn-navy btn-sm', 'See my Day Master card ↓');
-    cardLink.href = '#' + stem.id;
+    cardLink.href = '#' + stem.name.toLowerCase();
     cardLink.setAttribute('data-card-link', '');
     actions.appendChild(cardLink);
 
